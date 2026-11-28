@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-multipart
+
+sqlalchemy
+psycopg[binary]
+pgvector
+alembic
+
+pydantic-settings
+python-dotenv
+
+sentence-transformers
+docling
+trafilatura
